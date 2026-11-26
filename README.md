@@ -61,6 +61,17 @@ A full-stack, real-time messaging web application built with TypeScript, React, 
 
 ---
 
+## Deployment
+
+| Service | Platform | Notes |
+| --- | --- | --- |
+| **Frontend** | Vercel | SPA routing configured via `client/vercel.json` |
+| **Backend (API & WebSocket)** | Railway | Serves Express REST API and `ws` upgrades (`SameSite=None; Secure` cookies in production) |
+| **Database** | Neon | Managed PostgreSQL connected via Prisma (`@prisma/adapter-pg`) |
+| **Object Storage** | Supabase Storage | Hosts processed WebP user avatars and group images |
+
+---
+
 ## Project Structure
 
 ```text
